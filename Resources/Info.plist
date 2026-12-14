@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>com.madhushree.notchvoice</string>
+    <key>CFBundleName</key>
+    <string>NotchVoice</string>
+    <key>CFBundleDisplayName</key>
+    <string>NotchVoice</string>
+    <key>CFBundleExecutable</key>
+    <string>NotchVoice</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>26.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>NotchVoice listens while you hold the push-to-talk key so it can act on what you say.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>NotchVoice transcribes your commands on-device as you speak.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>NotchVoice controls apps like Notes and Reminders to carry out your spoken commands.</string>
+</dict>
+</plist>

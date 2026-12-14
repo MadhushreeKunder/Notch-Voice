@@ -1,0 +1,62 @@
+[
+  {
+    "name": "open Notes and dictate a note",
+    "revisions": [
+      "Can",
+      "Can you open",
+      "Can you open up the",
+      "Can you open up the Notes",
+      "Can you open up the Notes app",
+      "Can you open up the Notes app for me and",
+      "Can you open up the Notes app for me and create a note",
+      "Can you open up the Notes app for me and create a note that says",
+      "Can you open up the Notes app for me and create a note that says hello",
+      "Can you open up the Notes app for me and create a note that says hello. This is a test."
+    ],
+    "expectLaunch": "Notes",
+    "expectLaunchBy": 4,
+    "expectEffect": "createNote(\"Hello. This is a test.\")"
+  },
+  {
+    "name": "take a note without naming the app",
+    "revisions": [
+      "Take a",
+      "Take a note",
+      "Take a note call the dentist",
+      "Take a note call the dentist tomorrow morning"
+    ],
+    "expectLaunch": "Notes",
+    "expectEffect": "createNote(\"Call the dentist tomorrow morning\")"
+  },
+  {
+    "name": "just open Safari",
+    "revisions": ["Open", "Open Safari", "Open Safari please"],
+    "expectLaunch": "Safari",
+    "expectLaunchBy": 1
+  },
+  {
+    "name": "reminder",
+    "revisions": [
+      "Remind me",
+      "Remind me to",
+      "Remind me to water the plants"
+    ],
+    "expectEffect": "addReminder(\"Water the plants\")"
+  },
+  {
+    "name": "volume",
+    "revisions": ["Turn the", "Turn the volume", "Turn the volume down"],
+    "expectNoLaunch": true,
+    "expectEffect": "setVolume(down)"
+  },
+  {
+    "name": "question about an app, not a command",
+    "revisions": [
+      "What's",
+      "What's a good",
+      "What's a good note taking app",
+      "What's a good note taking app for students"
+    ],
+    "expectNoLaunch": true
+  }
+]

@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.build/
+build/
+.swiftpm/
+node_modules/
+__pycache__/
+.venv/
+.DS_Store
